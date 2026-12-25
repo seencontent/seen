@@ -18,5 +18,10 @@
   "displayName": "SEEN",
   "license": "MIT",
   "repository": "https://github.com/seencontent/seen",
-  "logo": "assets/logo.png"
+  "logo": "assets/logo.png",
+  "mcpServers": {
+    "seen": {
+      "url": "https://mcp.seencontent.com/mcp"
+    }
+  }
 }
