@@ -1,0 +1,22 @@
+{
+  "name": "seen",
+  "version": "0.3.0",
+  "description": "Create and edit photos, videos, voiceovers and music with SEEN, and search licensed Arabic stock content. Every creation shows its price in credits first and runs only after you confirm it.",
+  "author": {
+    "name": "Seen Content LLC",
+    "email": "info@seencontent.com",
+    "url": "https://www.seencontent.com"
+  },
+  "homepage": "https://www.seencontent.com/mcp",
+  "keywords": [
+    "image",
+    "video",
+    "audio",
+    "arabic",
+    "stock"
+  ],
+  "displayName": "SEEN",
+  "license": "MIT",
+  "repository": "https://github.com/seencontent/seen",
+  "logo": "assets/logo.png"
+}
