@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "seen",
+  "version": "0.3.0",
+  "description": "Create and edit photos, videos, voiceovers and music with SEEN, and search licensed Arabic stock content. Every creation shows its price in credits first and runs only after you confirm it.",
+  "author": {
+    "name": "Seen Content LLC",
+    "email": "info@seencontent.com",
+    "url": "https://www.seencontent.com"
+  },
+  "homepage": "https://www.seencontent.com/mcp",
+  "repository": "https://github.com/seencontent/seen",
+  "license": "MIT",
+  "keywords": [
+    "image",
+    "video",
+    "audio",
+    "voiceover",
+    "music",
+    "arabic",
+    "stock",
+    "mcp"
+  ]
+}
